@@ -1,0 +1,38 @@
+<!-- jet-composites/professional-form/view.html -->
+<div class="professional-form-component">
+  <div class="form-container">
+
+    <!-- Occupation Field -->
+    <div class="form-group">
+      <oj-label for="occupation" class="form-label">Occupation</oj-label>
+      <oj-select-single id="occupation" class="oj-complete" data="[[occupationDP]]" value="{{selectedOccupation}}"
+        placeholder="Select Occupation">
+      </oj-select-single>
+    </div>
+
+    <!-- Nature of Business Field -->
+    <div class="form-group">
+      <oj-label for="natureOfBusiness" class="form-label">Nature of Business</oj-label>
+      <oj-select-single id="natureOfBusiness" class="oj-complete" data="[[natureOfBusinessDP]]"
+        value="{{selectedNatureOfBusiness}}" placeholder="Type nature of business">
+      </oj-select-single>
+    </div>
+
+    <!-- Type of Business Field -->
+    <div class="form-group">
+      <oj-label for="typeOfBusiness" class="form-label">Type of Business</oj-label>
+      <oj-select-single id="typeOfBusiness" class="oj-complete" data="[[typeOfBusinessDP]]"
+        value="{{selectedTypeOfBusiness}}" placeholder="Type of business">
+      </oj-select-single>
+    </div>
+
+    <!-- Monthly Income Field -->
+    <div class="form-group">
+      <oj-label for="monthlyIncome" class="form-label">Monthly Income</oj-label>
+      <oj-input-text id="monthlyIncome" class="oj-complete" value="{{formattedIncome}}"
+        placeholder="Enter Your Expected Monthly Income">
+      </oj-input-text>
+    </div>
+
+  </div>
+</div>

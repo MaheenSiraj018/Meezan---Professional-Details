@@ -1,0 +1,52 @@
+/* jet-composites/app-footer/styles.css */
+
+app-footer {
+  display: block;
+  width: 100%;
+}
+
+.app-footer-component {
+  padding: 16px;
+  background-color: white;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.next-button {
+  width: 100%;
+}
+
+.next-button button {
+  width: 100%;
+  background-color: #701e7d !important;
+  border: none !important;
+  border-radius: 4px;
+  color: white !important;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px;
+  text-transform: none;
+  letter-spacing: 0.5px;
+  transition: background-color 0.3s ease;
+  min-height: 48px;
+}
+
+.next-button button:hover {
+  background-color: #8b2a96 !important;
+}
+
+.next-button button:active {
+  background-color: #5a1864 !important;
+}
+
+/* Override OJET button chroming */
+.oj-button-button.oj-button-cta {
+  background-color: #701e7d !important;
+}
+
+.oj-button-button.oj-button-cta:hover {
+  background-color: #8b2a96 !important;
+}
+
+.oj-button-button.oj-button-cta:active {
+  background-color: #5a1864 !important;
+}

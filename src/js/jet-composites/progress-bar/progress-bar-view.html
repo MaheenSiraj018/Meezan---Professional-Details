@@ -1,0 +1,11 @@
+<!-- jet-composites/progress-bar/view.html -->
+<div class="progress-bar-component">
+  <div class="progress-segments">
+    <!-- ko foreach: segments -->
+    <div class="progress-segment" 
+         data-bind="click: $parent.handleSegmentClick.bind($parent, $index()), 
+                    css: { 'active': $index() < $parent.activeSegments() }">
+    </div>
+    <!-- /ko -->
+  </div>
+</div>

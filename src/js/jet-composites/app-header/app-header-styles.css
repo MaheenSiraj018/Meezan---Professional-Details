@@ -1,0 +1,44 @@
+/* jet-composites/app-header/styles.css */
+
+app-header {
+  display: block;
+  width: 100%;
+}
+
+.app-header-component {
+  background: linear-gradient(135deg, #701e7d 0%, #8b2a96 100%);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  padding: 12px 8px;
+  min-height: 56px;
+}
+
+.header-back-button {
+  margin-right: 8px;
+}
+
+.header-back-button button {
+  background: transparent !important;
+  border: none !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+}
+
+.back-icon {
+  color: white;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.header-title {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+  flex: 1;
+}

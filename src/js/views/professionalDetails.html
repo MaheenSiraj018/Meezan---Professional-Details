@@ -1,0 +1,7 @@
+<div class="oj-flex oj-sm-flex-direction-column oj-sm-padding-2x">
+  <app-header on-on-back="[[handleBackClick]]"></app-header>
+  <progress-bar params="totalSegments: 5, activeSegments: activeSegments"></progress-bar>
+  <professional-form></professional-form>
+  <app-footer on-on-next="[[handleNextClick]]"></app-footer>
+  <app-toast params="message: toastMessage, showToast: showToast"></app-toast>
+</div>
